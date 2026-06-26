@@ -4,4 +4,4 @@
 
 ### Chapter 1
 
-- [1.1.](https://github.com/msilaev/KubernetesSubmissions/tree/1.01/log_output)
+- [1.1.](https://github.com/msilaev/KubernetesSubmissions/tree/1.1/log_output)
