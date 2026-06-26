@@ -2,6 +2,6 @@
 
 ## Exercises
 
-### Chapter 2
+### Chapter 1
 
-- [1.1.](https://github.com/msilaev/KubernetesSubmissions/releases/tag/v1.01)
+- [1.1.](https://github.com/msilaev/KubernetesSubmissions/tree/1.01/log_output)
