@@ -14,4 +14,7 @@ spec:
     spec:
       containers:
         - name: webserver
-          image: msilaev/todo:1.0
+          image: msilaev/todo:1.2
+          env:
+            - name: PORT
+              value: "8080"
