@@ -14,4 +14,4 @@
 
 - [1.5.](https://github.com/msilaev/KubernetesSubmissions/tree/1.5/the_project/todo-app)
 
-- [1.6.](https://github.com/msilaev/KubernetesSubmissions/tree/1.6/log_output)
+- [1.10.](https://github.com/msilaev/KubernetesSubmissions/tree/1.10/log_output)
