@@ -1,17 +1,31 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: stringgenerator-dep
+  name: stringgenerator-get
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: stringgenerator
+      app: stringgenerator-get
   template:
     metadata:
       labels:
-        app: stringgenerator
+        app: stringgenerator-get
     spec:
+      volumes:
+        - name: shared-files
+          emptyDir: {}
       containers:
         - name: stringgenerator
-          image: msilaev/log-output:1.0
+          image: msilaev/stringgenerator:1.0
+          volumeMounts:
+            - name: shared-files
+              mountPath: /usr/src/app/files
+        - name: stringresponse
+          image: msilaev/stringresponse:1.0
+          volumeMounts:
+            - name: shared-files
+              mountPath: /usr/src/app/files
+          env:
+            - name: PORT
+              value: "8080"
